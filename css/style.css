@@ -1,0 +1,144 @@
+.contenedor {
+    background-color: aliceblue;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    height: 400px;
+}
+
+.n1, .n2, .n3, .n4 {
+    background-color: azure;
+    border: 3px solid black;
+    display: flex;
+}
+
+.n1 {
+    grid-column: 1/3;
+    grid-row: 1/2;
+    justify-content: center;
+    align-items: center;
+}
+.n2 {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+}
+.n3 {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    justify-content: center;
+    align-items: center;
+}
+.n4 {
+    grid-column: 1/3;
+    grid-row: 3/4;
+    background-color: azure;
+    z-index: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.muñe {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: auto;
+}
+
+.cabeza {
+    width: 200px;
+    height: 200px;
+    background-color: bisque;
+    border-radius: 50%;
+    border: 7px solid black;
+    position: relative;
+    z-index: 2;
+}
+
+.ojo1, .ojo2 {
+    background-color: white;
+    width: 50px;
+    height: 70px;
+    border: 7px solid black;
+    border-radius: 150px 150px 50px 50px;
+    position: absolute;
+    top: 50px;
+    z-index: 3;
+}
+.ojo1 { left: 20%; }
+.ojo2 { right: 10%; border-radius: 150px 150px 50px 70px; }
+
+.mojo {
+    background-color: black;
+    width: 7px;
+    height: 20px;
+    border: 10px solid black;
+    border-radius: 150px 150px 50px 70px;
+    margin: auto;
+    position: relative;
+    top: 23px;
+}
+
+.boca {
+    background-color: bisque;
+    width: 160px;
+    height: 100px;
+    border: 7px solid black;
+    border-radius: 60px;
+    position: absolute;
+    bottom: -20px;
+    left: 25px;
+    z-index: 4;
+}
+
+.nariz {
+    background-color: black;
+    width: 30px;
+    height: 10px;
+    border: 10px solid black;
+    border-radius: 20px;
+    margin: auto;
+    position: relative;
+    top: 13px;
+}
+
+.oreja1, .oreja2 {
+    background-color: burlywood;
+    width: 70px;
+    height: 70px;
+    border: 7px solid black;
+    position: absolute;
+    top: -15px;
+    z-index: 1;
+}
+.oreja1 {
+    border-radius: 40px 60px 0 60px;
+    left: -40px;
+}
+.oreja2 {
+    border-radius: 60px 40px 60px 0;
+    right: -40px;
+}
+.coreja1{
+    background-color: black;
+    width: 45px;
+    height: 45px;
+    border-radius: 20px 50px 0px 50px;
+    position: relative;
+    top: 25px;
+    left: 12px; 
+    margin: auto;
+}
+.coreja2{
+    background-color: black;
+    width: 45px;
+    height: 45px;
+    border-radius: 50px 20px 50px 0px;
+    position: relative;
+    top: 20px;
+    right: 5px; 
+    margin: auto;
+}
+
